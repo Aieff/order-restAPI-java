@@ -49,10 +49,12 @@ Criar pedido
 POST /orders
 
 Body (JSON):
+```bash
 {
   "customerName": "Gabriel",
   "totalAmount": 200.00
 }
+```
 
 ### 🐰 RabbitMQ configuration
 Ao criar um pedido, um evento OrderCreatedEvent é publicado e consumido de forma assíncrona.
